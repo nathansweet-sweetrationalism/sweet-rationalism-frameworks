@@ -38,3 +38,10 @@ Text and PDFs: [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 ## Criticism
 
 The frameworks are research programmes in development, not established results, and they apply their own standards to themselves. Criticism that identifies a real failure condition is welcome: open an issue, or use the [contact page](https://sweetrationalism.com/contact-nathan-sweet/).
+
+## Related research and reproducible tests
+
+- [Sweet Rationalism research archive](https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research): article-specific source snapshots, revision trails, and reproducible criticism, including applications that test the RCF methodology against alternatives. For each argument, the [original site article](https://sweetrationalism.com/articles/) remains the canonical published text.
+- [Levin sorting cross-audits](https://github.com/nathansweet-sweetrationalism/levin-sorting-audits): executable mathematics, code and source checks on the Zhang–Goldstein–Levin sorting debate, illustrating a concrete model-comparison and correction workflow. Those audit outcomes are case-specific, not evidence that RCF itself is verified.
+
+Relevant primary code is linked at the article level after checking the researcher or laboratory's actual source. These links document intellectual and test relationships, not endorsement, collaboration or reciprocal citation by external scholars.
