@@ -35,3 +35,8 @@ Definitions, earlier names and citation formats: [sweetrationalism.com/framework
 ## Revision 59 · 21 October 2026
 
 Added formal necessity and identity gates, a representation-selection tournament, calibrated source audits, and executable cross-domain bridge tests. Distinguished candidate geometry from warranted mathematical or ontological identity. (Before this repository existed; summarized from the revision notice on each [framework page](https://sweetrationalism.com/frameworks/).)
+
+
+## 2026-12-10 — Web edition corrections and history links (Eastern)
+
+The current HTML sources and `web-editions/current/` WordPress snapshots now include the canonical reading-copy corrections of December 10. Full pre-relocation WordPress bodies are preserved in [`web-editions/2026-12-10-before/`](web-editions/2026-12-10-before/); exact detached correction notes are in [`revision-notes/`](revision-notes/). The pages link directly to file-level Git history. These are updated web editions, not a new Zenodo deposit or PDF release. The Revision 61 tag and DOI deposits remain immutable.

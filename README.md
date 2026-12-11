@@ -18,7 +18,7 @@ The same definitions and DOIs, with a mirror of this repository, are on OSF: <ht
 
 - The `.html` files are the authored source of each framework, and of the worldview, at the current revision. The [Rev-61 tag](https://github.com/nathansweet-sweetrationalism/sweet-rationalism-frameworks/tree/Rev-61) marks the Revision 61 release, including the 5 November 2026 corrections to the PDFs and links. The commit history and changelog record any later corrections.
 - The `.pdf` files are the corrected reading copies also served by Sweet Rationalism. The DOI links identify the Zenodo deposits.
-- The web pages are the canonical reading copies and include a definition box, citation line and revision notice.
+- The web pages are the canonical reading copies and include a definition box, citation line and direct Git history link. The current HTML source may include post-Rev-61 web corrections; the PDF and DOI identify the archived release.
 - [CHANGELOG.md](CHANGELOG.md) summarizes what each revision changed and why.
 
 History in this repository starts at Revision 61. Earlier revisions are summarized in the revision notes on each framework page.
@@ -45,3 +45,9 @@ The frameworks are research programmes in development, not established results, 
 - [Levin sorting cross-audits](https://github.com/nathansweet-sweetrationalism/levin-sorting-audits): executable mathematics, code and source checks on the Zhang–Goldstein–Levin sorting debate, illustrating a concrete model-comparison and correction workflow. Those audit outcomes are case-specific, not evidence that RCF itself is verified.
 
 Relevant primary code is linked at the article level after checking the researcher or laboratory's actual source. These links document intellectual and test relationships, not endorsement, collaboration or reciprocal citation by external scholars.
+
+## Current web editions
+
+- [Exact current WordPress bodies](web-editions/current/)
+- [December 10 pre-relocation editions](web-editions/2026-12-10-before/)
+- [Detailed correction notes](revision-notes/)
